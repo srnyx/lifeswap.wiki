@@ -2,6 +2,7 @@
 [Hangar]: https://hangar.papermc.io/srnyx/LifeSwap
 [Spigot]: https://spigotmc.org/resources/105208
 [Bukkit]: https://dev.bukkit.org/projects/lifeswap
+[GitHub]: https://github.com/srnyx/lifeswap/releases
 
 [discordImg]: https://img.shields.io/discord/674747332440358931.svg?logo=discord&label=Discord&colorB=7289DA
 [discord]: https://srnyx.com/discord
@@ -15,6 +16,6 @@
 > © 2023 **[srnyx](https://srnyx.com)**  
 > Thank you for using my plugin
 >
-> **[Modrinth]** | **[Hangar]** | **[Spigot]** | **[Bukkit]**
+> **[Modrinth]** | **[Hangar]** | **[Spigot]** | **[Bukkit]** | **[GitHub]**
 > 
 > [![discordImg]][discord] [![issuesImg]][issues] [![starsImg]][stars]
