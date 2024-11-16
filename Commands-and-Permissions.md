@@ -1,13 +1,15 @@
 # Commands
 
-| Command          | Description                               | Permission       |
-|:-----------------|:------------------------------------------|:-----------------|
-| `/swap <player>` | Initiates a swap with the targeted player | `lifeswap.swap`  |
-| `/reset`         | Reloads the config and messages files     | `lifeswap.reset` |
+| Command                              | Description                                                                     | Permission        |
+|:-------------------------------------|:--------------------------------------------------------------------------------|:------------------|
+| `/lifeswapreload`                    | Reloads the config and messages files                                           | `lifeswap.reload` |
+| `/lifeswapstart <player1> [player2]` | Start a swap game with the specified player (or between the 2 specific players) | `lifeswap.start`  |
+| `/lifeswapstop [player]`             | Stop all swap games or just the one with the specified player                   | `lifeswap.stop`   |
 
 # Permissions
 
-| Permission       | Description                               | Default |
-|:-----------------|:------------------------------------------|:--------|
-| `lifeswap.swap`  | Allows the player to use `/swap <player>` | `op`    |
-| `lifeswap.reset` | Allows the player to use `/reset`         | `op`    |
+| Permission        | Description                                | Default |
+|:------------------|:-------------------------------------------|:--------|
+| `lifeswap.reload` | Allows the player to use `/lifeswapreload` | `op`    |
+| `lifeswap.start`  | Allows the player to use `/lifeswapstart`  | `op`    |
+| `lifeswap.stop`   | Allows the player to use `/lifeswapstop`   | `op`    |
